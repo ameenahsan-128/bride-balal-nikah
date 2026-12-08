@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bride-balal-nikah/static/css/main.93c47957.css",
+    "main.js": "/bride-balal-nikah/static/js/main.0d3c21cc.js",
+    "index.html": "/bride-balal-nikah/index.html",
+    "main.93c47957.css.map": "/bride-balal-nikah/static/css/main.93c47957.css.map",
+    "main.0d3c21cc.js.map": "/bride-balal-nikah/static/js/main.0d3c21cc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.93c47957.css",
+    "static/js/main.0d3c21cc.js"
+  ]
+}
