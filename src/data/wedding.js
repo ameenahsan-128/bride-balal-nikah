@@ -4,10 +4,10 @@ export const WEDDING_DATA = {
   brideName: "Muneera",
   groomName: "Bilal",
   // Full names shown on the main (hero) section
-  heroBride: { title: "Dr.", name: "Muneera Mujeeb", lineage: "Granddaughter of Ismail Kunju (Late) & Kamarnisa" },
-  heroGroom: { title: "", name: "Bilal Basheer", lineage: "S/o Mr. & Mrs. Basheer" },
+  heroBride: { title: "Dr.", name: "Muneera Mujeeb", lineage: "D/O Mr. Mujeeb Rahuman & Mrs. Saifunisa Mujeeb" },
+  heroGroom: { title: "", name: "Bilal Basheer", lineage: "S/O Mr. Basheer & Mrs. Fathima Basheer" },
   // Where the background song starts, in seconds (e.g. 1:05 → 65). Loops back here too.
-  songStartSeconds: 0,
+  songStartSeconds: 18,
   bismillah: "بسم الله الرحمن الرحيم",
   eventDateDisplay: "SUNDAY · 27TH DECEMBER 2026",
   eventDateShort: "27 · 12 · 2026",
@@ -15,7 +15,8 @@ export const WEDDING_DATA = {
   scratchDate: { weekday: "Sunday", date: "27 December 2026", time: "5:00 PM onwards" },
   eventDateISO: "2026-12-27T17:00:00+05:30",
   eventEndISO: "2026-12-27T22:00:00+05:30",
-  locationShort: "Karunagapalli, Kollam",
+  locationShort: "Kollam",
+  heroPlace: "Kollam",
   tagline: "Two souls, one beautiful beginning — we invite you to share in our joy.",
   inviteMessage:
     "With hearts full of gratitude, our families joyfully invite you to celebrate the Nikkah of Muneera Mujeeb & Bilal Basheer. Your presence and blessings would make this occasion truly complete as we begin a lifetime together.",
@@ -25,7 +26,7 @@ export const WEDDING_DATA = {
     title: "The Nikkah",
     date: "Sunday, 27th December 2026",
     time: "Evening, 5:00 PM onwards",
-    venue: "Ramees Courtyard by Karbala, Karunagapalli"
+    venue: "Ramees Courtyard by Karbala, Kollam"
   },
   program: [
     { label: "The Arrival", time: "4:30 PM", detail: "Welcome drinks & seating" },
@@ -46,7 +47,7 @@ export const WEDDING_DATA = {
   },
   venueDetails: {
     name: "Ramees Courtyard by Karbala",
-    address: "Karunagapalli, Kollam District, Kerala, India",
+    address: "Kollam, Kerala, India",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=RAMEES+COURTYARD+by+KARBALA,+Karunagappally",
     mapEmbed: "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sRAMEES+COURTYARD+by+KARBALA,+Karunagappally!6i15"
   },
